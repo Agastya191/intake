@@ -31,3 +31,5 @@ Form setup (name, description, questions, results channel, role) and, per respon
 View Channels, Send Messages, Embed Links, and Manage Roles (only for giving a role on accept; intake's role must be above that role). Gateway intents: Guilds only.
 
 Invite scopes: `bot applications.commands`, permissions integer `268454912`.
+
+Invite: https://discord.com/oauth2/authorize?client_id=1580686166703870055
