@@ -23,5 +23,15 @@
   },
   "engines": {
     "node": ">=20.6"
+  },
+  "description": "Forms and applications for Discord servers",
+  "author": "hearth studio",
+  "homepage": "https://github.com/hearth-studio/intake#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hearth-studio/intake.git"
+  },
+  "bugs": {
+    "url": "https://github.com/hearth-studio/intake/issues"
   }
 }
