@@ -2,7 +2,7 @@
 
 <h1 align="center">intake</h1>
 
-<p align="center">by <a href="https://github.com/39hz-studio">39 Hz Studio</a></p>
+<p align="center">by <a href="https://github.com/hearth-studio">Hearth</a></p>
 
 Forms and applications for Discord servers. Build a form (staff applications, event sign-ups, feedback, ban appeals), post a button, and members fill it in through a pop-up right inside Discord. Every response lands in a private staff channel with Accept and Deny buttons that can hand out a role and let the applicant know automatically.
 
