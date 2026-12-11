@@ -6,6 +6,8 @@
 
 Forms and applications for Discord servers. Build a form (staff applications, event sign-ups, feedback, ban appeals), post a button, and members fill it in through a pop-up right inside Discord. Every response lands in a private staff channel with Accept and Deny buttons that can hand out a role and let the applicant know automatically.
 
+**[Add intake to your server](https://discord.com/oauth2/authorize?client_id=1580686166703870055)**
+
 Built with discord.js v14 and TypeScript.
 
 ## Run it
