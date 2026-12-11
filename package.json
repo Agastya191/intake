@@ -25,13 +25,13 @@
     "node": ">=20.6"
   },
   "description": "Forms and applications for Discord servers",
-  "author": "hearth studio",
-  "homepage": "https://github.com/hearth-studio/intake#readme",
+  "author": "39 Hz Studio",
+  "homepage": "https://github.com/39hz-studio/intake#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/hearth-studio/intake.git"
+    "url": "git+https://github.com/39hz-studio/intake.git"
   },
   "bugs": {
-    "url": "https://github.com/hearth-studio/intake/issues"
+    "url": "https://github.com/39hz-studio/intake/issues"
   }
 }
